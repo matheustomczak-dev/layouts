@@ -1,0 +1,48 @@
+.porple{
+background-color: blueviolet;
+display: flex;
+justify-content: center;
+padding: 30px;
+
+}
+.blue{
+
+background-color: aqua;
+margin: 20px;
+padding: 20px;
+
+}
+
+.yo{
+
+background-color: brown;
+padding: 20px;
+margin: 20px;
+
+}
+
+.flex{
+
+display: flex;
+
+
+}
+
+.red{
+background-color: yellow;
+padding-right: 110px;
+
+}
+.green{
+
+    background-color: black;
+    padding-bottom: 80px;
+}
+
+.preto {
+
+background-color: chartreuse;
+padding-bottom: 80px;
+margin: 20px;
+
+}
